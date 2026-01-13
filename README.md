@@ -1,5 +1,7 @@
 # 🦁 Phishing & Deepfake Detection for Gmail
 
+## Personal repository to store [group project](https://github.com/sungjunleeee/phishing-detection-extension)
+
 A privacy-first Chrome extension designed to protect Columbia University students (and everyone else!) from phishing attacks and deepfake content in Gmail.
 
 ## 1. Problem Statement: Why Phishing Matters?
